@@ -1,0 +1,88 @@
+﻿/* =======================
+   GLOBAL STYLE
+======================= */
+body {
+    font-family: Inter, system-ui, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* =======================
+   CARD STYLE
+======================= */
+.card {
+    border-radius: 1rem;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* Shadow lebih halus */
+.card-shadow-sm {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Hover efek biar ada "angkat" */
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* =======================
+   TABLE
+======================= */
+.table {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+/* Hover row */
+.table tbody tr:hover {
+    background-color: #f1f5f9;
+    transition: 0.2s;
+}
+
+/* =======================
+   BUTTON DELETE
+======================= */
+.btn-delete {
+    min-width: 80px;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+/* Hover lebih smooth */
+.btn-delete:hover {
+    background-color: #dc3545;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* =======================
+   INPUT & FORM
+======================= */
+.form-control,
+.form-select {
+    border-radius: 0.6rem;
+    transition: all 0.2s ease;
+}
+
+/* Fokus input */
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.2);
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    backdrop-filter: blur(8px);
+}
+
+/* =======================
+   TRANSITION GLOBAL
+======================= */
+* {
+    transition: all 0.2s ease-in-out;
+}
